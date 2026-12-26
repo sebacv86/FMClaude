@@ -1,0 +1,9 @@
+old km/h, pico vertical (m/s), pico de flexoextensión (°/s), intervalos planos, puntera (mm/s) 25.236177696000002 2.5402520000000095 2951.4617311437746 607 14.781575890837912
+exceso tras los dos giros (m) [1.3109289000000004, 1.4593841899999997] error al parar (m) 0.10307051375756443
+route km/h, pico vertical (m/s), pico de flexoextensión (°/s), intervalos planos, puntera (mm/s) 24.552348048 1.0370259999999965 1972.8001821700288 654 0.1538911486275503
+exceso tras los dos giros (m) [0.658652, 0.6285148999999999] error al parar (m) 0.04935091172443187
+duel km/h, pico vertical (m/s), pico de flexoextensión (°/s), intervalos planos, puntera (mm/s) 22.145912496 1.1868160000000127 1933.983774669808 643 15.125820888865913
+steady km/h, pico vertical (m/s), pico de flexoextensión (°/s), intervalos planos, puntera (mm/s) 24.805271700000002 1.0370320000000044 2009.4462710284474 633 0.15183014002502326
+exceso tras los dos giros (m) [0.6060669999999995, 0.6850807999999997] error al parar (m) 0.051389897941790455
+primer apoyo izquierdo tras el impulso y en el control (s) 1.52 1.57
+cadencia en recta (pasos/s) 3.7037037037037037

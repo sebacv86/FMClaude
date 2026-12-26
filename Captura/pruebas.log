@@ -1,0 +1,27 @@
+lane 0 picos torso, brazo y rodilla (grados/s) [ 345.  900. 1299.]
+pie con carga 0 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 3.295 s
+pie con carga 1 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 4.125 s
+base 0 picos torso, brazo y rodilla (grados/s) [ 175.  875. 1379.]
+pie con carga 0 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 3.295 s
+pie con carga 1 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 4.125 s
+steady 0 picos torso, brazo y rodilla (grados/s) [ 317.  861. 1288.]
+pie con carga 0 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 6.37 s
+pie con carga 1 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 6.705 s
+duel separación mínima de ejes brazo/brazo y brazo/torso (m) 0.191 0.415
+duel 0 picos torso, brazo y rodilla (grados/s) [ 307.  787. 1829.]
+pie con carga 0 media y máximo m/s 0.0017 0.308 máximo por apoyo en cm 0.35 desde 2.795 s
+pie con carga 1 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 4.2 s
+duel 1 picos torso, brazo y rodilla (grados/s) [ 224.  667. 1774.]
+pie con carga 0 media y máximo m/s 0.0283 2.965 máximo por apoyo en cm 5.7 desde 2.56 s
+pie con carga 1 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 0.0 s
+press separación mínima de ejes brazo/brazo y brazo/torso (m) 0.171 0.33
+press 0 picos torso, brazo y rodilla (grados/s) [ 293.  852. 1758.]
+pie con carga 0 media y máximo m/s 0.0031 0.347 máximo por apoyo en cm 0.62 desde 2.24 s
+pie con carga 1 media y máximo m/s 0.0306 2.638 máximo por apoyo en cm 6.67 desde 3.58 s
+press 1 picos torso, brazo y rodilla (grados/s) [ 261.  905. 1771.]
+pie con carga 0 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 0.34 s
+pie con carga 1 media y máximo m/s 0.0004 0.056 máximo por apoyo en cm 0.07 desde 2.3 s
+Error medio en grados (brazo, antebrazo, rodilla, giro e inclinación de hombros)
+09_07 [15.9  43.36 19.79  3.77  2.84] [ 4.88 15.87 16.26  0.87  1.34]
+09_04 [16.02 42.08 19.48  3.02  2.03] [ 6.2  15.3  12.    0.67  0.59]
+09_11 [14.64 31.69 19.99  3.34  2.07] [ 3.73  7.3  14.26  0.38  0.29]

@@ -1,0 +1,7 @@
+steady 0 picos torso, brazo y rodilla (°/s) [ 186. 1032. 2009.] -> [ 187.  919. 1466.]
+duel separación mínima de ejes brazo/brazo y brazo/torso (m) 0.191 0.245
+duel 0 picos torso, brazo y rodilla (°/s) [ 340. 1045. 1934.] -> [ 307.  782. 1239.]
+duel 1 picos torso, brazo y rodilla (°/s) [ 308.  912. 1946.] -> [ 211.  858. 1511.]
+press separación mínima de ejes brazo/brazo y brazo/torso (m) 0.171 0.33
+press 0 picos torso, brazo y rodilla (°/s) [ 438. 2395. 1976.] -> [ 317.  911. 1701.]
+press 1 picos torso, brazo y rodilla (°/s) [ 302. 1020. 1956.] -> [ 272.  825. 1636.]

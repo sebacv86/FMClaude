@@ -1,5 +1,33 @@
 # FMGPT
 
+[Actualizar y abrir el visor local en Windows](windows/visor/README.md)
+
+[Entrenamiento · diez ejercicios con El loco configurable y partido 5 contra 5 en vivo](Enlace/README.md)
+
+[Impulso · transferencia de peso y cambios de ritmo](Impulso/README.md) · [Video comparativo](videos/impulso.mp4)
+
+[Zancada · trote y sprint sin pelota](Zancada/README.md) · [Video comparativo](videos/zancada.mp4)
+
+[Cadencia · frenadas, aceleración y uno contra uno](Cadencia/README.md) · [Video](videos/cadencia.mp4)
+
+[Pisada · motion matching y duelos](Pisada/README.md) · [Video](videos/pisada.mp4)
+
+[Gestos · recepción, cortes, remates y estiradas](Gestos/README.md) · [Video](videos/gestos.mp4) · [Antes y después](videos/comparativa.mp4)
+
+[Ambidiestro · conducción, remates y aterrizaje](Ambidiestro/README.md)
+
+[Cancha · trote, sprint, tiros libres, zigzag y disputas](Cancha/README.md)
+
+[Perfil · apoyos, giros y disputas](Perfil/README.md) · [Video de 23 segundos](videos/Perfil.mp4)
+
+[Captura · carrera con referencias humanas](Captura/README.md) · [Video de 23 segundos](videos/Captura.mp4) · [Validación en Windows](Captura/DEV.md)
+
+[Contacto · torso, brazos y rodillas](Contacto/README.md) · [Video de 23 segundos](videos/Contacto.mp4)
+
+[Agilidad · carrera, frenada y giro](Agilidad/README.md) · [Video de 27 segundos](videos/Agilidad.mp4)
+
+[Experimento de biodinámica](Biodinamica/README.md) · [Comparación en video](videos/Biodinamica.mp4)
+
 Motor experimental de fútbol en 3D. La versión actual es **Retorno**, un duelo 1 contra 1 con pelota independiente, carrera, pérdida de equilibrio, caída y vuelta a la jugada.
 
 [Video de Retorno](videos/Retorno.mp4) · [Cómo funciona](Retorno/README.md) · [Pruebas](Retorno/pruebas.log)

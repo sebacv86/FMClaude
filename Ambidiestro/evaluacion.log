@@ -1,0 +1,88 @@
+grupo modo separación amplitud conos izquierda derecha distancia máxima tiempo
+base --cancha 3 0.95 1 2 8 7.963 11.995
+base --cancha 3 1.1 5 0 12 2.003 12.235
+base --cancha 3 1.3 3 0 8 6.676 12.83
+base --cancha 3 1.45 0 0 15 8.757 15.995
+base --cancha 3.5 0.95 1 0 12 1.592 10.39
+base --cancha 3.5 1.1 4 0 9 7.99 11.99
+base --cancha 3.5 1.3 2 1 11 6.375 13.19
+base --cancha 3.5 1.45 2 1 13 4.144 15.995
+base --cancha 3.75 0.95 5 0 12 1.474 11.935
+base --cancha 3.75 1.1 3 1 9 9.167 15.995
+base --cancha 3.75 1.3 5 0 13 1.835 10.67
+base --cancha 3.75 1.45 2 1 5 10.632 9.005
+base --cancha 4 0.95 1 2 15 1.98 14.71
+base --cancha 4 1.1 5 0 11 1.803 12.805
+base --cancha 4 1.3 3 0 12 2.951 13.81
+base --cancha 4 1.45 3 0 8 3.175 9.815
+base --cancha 4.25 0.95 5 0 13 1.36 13.195
+base --cancha 4.25 1.1 2 1 14 5.757 15.995
+base --cancha 4.25 1.3 4 1 12 1.745 13.345
+base --cancha 4.25 1.45 3 0 8 8.298 13.25
+resumen base --cancha completados 5 ambos pies 8 mediana de separación máxima 3.6595
+grupo modo separación amplitud conos izquierda derecha distancia máxima tiempo
+base --ambos 3 0.95 5 6 8 1.238 10.42
+base --ambos 3 1.1 5 10 6 1.238 11.935
+base --ambos 3 1.3 5 7 10 1.348 11.88
+base --ambos 3 1.45 5 6 9 1.436 12.79
+base --ambos 3.5 0.95 5 10 10 1.238 11.46
+base --ambos 3.5 1.1 5 9 10 1.389 13.045
+base --ambos 3.5 1.3 5 12 8 1.238 12.01
+base --ambos 3.5 1.45 5 7 15 1.238 12.32
+base --ambos 3.75 0.95 5 13 6 1.238 12.255
+base --ambos 3.75 1.1 5 13 5 1.238 12.88
+base --ambos 3.75 1.3 5 12 12 1.238 12.79
+base --ambos 3.75 1.45 5 9 14 1.238 13.07
+base --ambos 4 0.95 5 13 8 1.238 12.935
+base --ambos 4 1.1 5 13 9 1.238 13.015
+base --ambos 4 1.3 5 14 5 1.238 14.585
+base --ambos 4 1.45 5 14 6 1.238 14.605
+base --ambos 4.25 0.95 5 11 11 1.238 13.38
+base --ambos 4.25 1.1 5 15 7 1.238 13.735
+base --ambos 4.25 1.3 5 15 9 1.238 14.06
+base --ambos 4.25 1.45 5 14 10 1.238 14.315
+resumen base --ambos completados 20 ambos pies 20 mediana de separación máxima 1.238
+grupo modo separación amplitud conos izquierda derecha distancia máxima tiempo
+extra --cancha 2.8 0.88 5 0 10 9.034 10.52
+extra --cancha 2.8 1.02 4 1 8 1.879 8.825
+extra --cancha 2.8 1.22 2 1 13 2.125 12.425
+extra --cancha 2.8 1.53 1 0 6 4.176 8.505
+extra --cancha 3.2 0.88 1 0 9 1.377 8.855
+extra --cancha 3.2 1.02 1 0 3 8.339 5.945
+extra --cancha 3.2 1.22 3 0 9 1.912 10.09
+extra --cancha 3.2 1.53 4 0 9 4.967 15.995
+extra --cancha 3.65 0.88 3 3 16 1.842 15.995
+extra --cancha 3.65 1.02 1 1 12 3.535 15.995
+extra --cancha 3.65 1.22 1 0 14 4.372 15.995
+extra --cancha 3.65 1.53 4 2 16 1.887 15.705
+extra --cancha 4.1 0.88 5 1 15 1.548 15.07
+extra --cancha 4.1 1.02 4 1 15 2.153 15.995
+extra --cancha 4.1 1.22 2 1 13 3.864 13.455
+extra --cancha 4.1 1.53 4 2 11 10.394 12.895
+extra --cancha 4.45 0.88 5 0 12 3.904 11.275
+extra --cancha 4.45 1.02 5 0 14 1.545 10.14
+extra --cancha 4.45 1.22 1 1 9 2.811 10.165
+extra --cancha 4.45 1.53 1 0 10 2.21 11.555
+resumen extra --cancha completados 4 ambos pies 10 mediana de separación máxima 2.5105
+grupo modo separación amplitud conos izquierda derecha distancia máxima tiempo
+extra --ambos 2.8 0.88 5 7 7 1.238 10.395
+extra --ambos 2.8 1.02 5 6 9 1.238 10.225
+extra --ambos 2.8 1.22 5 7 7 1.738 13.2
+extra --ambos 2.8 1.53 5 9 5 1.333 14.26
+extra --ambos 3.2 0.88 5 8 8 1.238 10.335
+extra --ambos 3.2 1.02 5 8 8 1.238 11.22
+extra --ambos 3.2 1.22 5 6 9 1.276 13.255
+extra --ambos 3.2 1.53 5 11 7 1.238 13.985
+extra --ambos 3.65 0.88 5 9 9 1.238 11.815
+extra --ambos 3.65 1.02 5 12 8 1.238 12.055
+extra --ambos 3.65 1.22 5 8 10 1.238 12.755
+extra --ambos 3.65 1.53 5 11 12 1.238 13.435
+extra --ambos 4.1 0.88 5 14 8 1.238 12.885
+extra --ambos 4.1 1.02 5 13 8 1.238 13.085
+extra --ambos 4.1 1.22 5 13 8 1.238 13.735
+extra --ambos 4.1 1.53 5 13 9 1.238 14.885
+extra --ambos 4.45 0.88 5 10 14 1.238 13.77
+extra --ambos 4.45 1.02 5 17 6 1.238 14.115
+extra --ambos 4.45 1.22 5 11 12 1.238 14.32
+extra --ambos 4.45 1.53 5 9 16 1.238 15.425
+resumen extra --ambos completados 20 ambos pies 20 mediana de separación máxima 1.238
