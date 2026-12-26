@@ -104,6 +104,11 @@ class Player:
  var sole_point=Vector2.ZERO
  var next_sole=0.
  var anchors=[null,null]
+ var air=[-1.,-1.]
+ var liftoff=[Vector2.ZERO,Vector2.ZERO]
+ var stance_yaw=[0.,0.]
+ var lifted=[false,false]
+ var cadence=5.
  var look=0.
  var foot=0
  var aim=Vector2.RIGHT
@@ -817,6 +822,7 @@ func move_player(i,b,v,chaser,dt):
  a.speed=lerpf(a.speed,a.velocity.length(),1.-exp(-dt*11.))
  var cadence=4.9+a.speed*1.85+1.6*absf(a.side_step)+1.1*a.backward
  if a.speed<.45:cadence=lerpf(1.2,cadence,smoothstep(.05,.45,a.speed))
+ a.cadence=cadence
  a.phase=wrapf(a.phase+dt*cadence,0.,TAU)
  if i==target and i!=direct and chase and elapsed>a.next_sole and ball.position.y<.145 and v.length()>1. and v.length()<4.35 and a.face.dot(towards)>.88 and v.dot(towards)<-.93*v.length():
   var t=(gap-.36)/v.length()
@@ -873,8 +879,10 @@ func step_boot(a,k,b,v,trap,kicking,control,redirect,dt):
   angle=a.pivot_yaw
   h=.084+.065*sin(PI*clampf((a.set_down-elapsed)/.115,0.,1.))
   a.anchors[k]=null
+  a.air[k]=-1.
  elif k==a.foot and (trap or control or kicking):
   a.anchors[k]=null
+  a.air[k]=-1.
   angle-=side*PI*.5
   h=.087
   if pitch and (control or kicking):angle=a.aim.angle()-side*PI*.5
@@ -904,12 +912,50 @@ func step_boot(a,k,b,v,trap,kicking,control,redirect,dt):
    p=a.pos+f*(.23 if incoming else .265+clampf(elapsed-touched_at-1.,0.,.24))+f.orthogonal()*clampf((b-a.pos).dot(f.orthogonal()),-.27,.27)
    if incoming and b.distance_to(a.pos)<.61:
     p-=f*.085*smoothstep(.0,.23,.61-b.distance_to(a.pos))
- elif cos(swing)<-.36 and a.speed>.36 and absf(a.turn)<3.:
-  if a.anchors[k]==null:a.anchors[k]=plane(boot.position)
-  p=a.anchors[k]
-  h=.084
  else:
-  a.anchors[k]=null
+  # Gait. A boot in stance stays where it landed, so it does not skate.
+  # It lifts when its share of the cycle ends or the leg runs out of reach,
+  # then flies in an arc to where the body will need it next.
+  var x=wrapf(swing-PI,-PI,PI)
+  var still=a.speed<.2
+  var duty=minf(lerpf(.62,.3,smoothstep(.8,5.,a.speed)),.66*a.cadence/(TAU*maxf(a.speed,.01)))
+  var hold=duty*TAU/a.cadence
+  var base=a.pos+f.orthogonal()*side*width+f*.048
+  var lead=(a.velocity*hold*.5).limit_length(.33)
+  var inside=absf(x)<PI*duty
+  if not inside:a.lifted[k]=false
+  if a.anchors[k]!=null:
+   var socket=a.pos+f.orthogonal()*side*.095
+   var ankle=a.anchors[k]-Vector2.from_angle(a.stance_yaw[k])*.05
+   var over=ankle.distance_to(socket)>.4
+   var twist=absf(angle_difference(a.stance_yaw[k],angle))
+   var free=a.anchors[1-k]!=null
+   if still:
+    if free and (over or twist>.5 or a.anchors[k].distance_to(base)>.11):a.anchors[k]=null
+   elif not inside:a.anchors[k]=null
+   elif over or twist>.9:
+    a.anchors[k]=null
+    a.lifted[k]=true
+  if a.anchors[k]==null:
+   if a.air[k]<0. or a.liftoff[k].distance_to(a.pos)>.9:
+    a.air[k]=maxf(a.air[k],0.)
+    a.liftoff[k]=plane(boot.position)
+   var wait=.2*(1.-a.air[k]) if still else wrapf(-PI*duty-x,0.,TAU)/a.cadence
+   a.air[k]=minf(1.,a.air[k]+dt*(1.-a.air[k])/maxf(wait,dt))
+   var s=a.air[k]
+   var land=base+lead+a.velocity*wait
+   p=a.liftoff[k].lerp(land,s*s*(3.-2.*s))
+   # The heel comes up early in the swing, higher the faster the run.
+   h=.084+(.03+.12*scale+.2*smoothstep(3.,6.,a.speed))*sin(PI*pow(s,.75))
+   limit=maxf(limit,3.*a.speed+3.)
+   if (s>=1. if still else inside and not a.lifted[k]):
+    a.anchors[k]=base+lead
+    a.stance_yaw[k]=angle
+    a.air[k]=-1.
+  if a.anchors[k]!=null:
+   p=a.anchors[k]
+   angle=a.stance_yaw[k]
+   h=.084
  if not redirect and not kicking and not control and plane(boot.position).distance_to(b)<.29:limit=minf(limit,.85)
  # Apply the reach constraint to the physical boot after cushioning.
  # The socket moves even while the foot is braking or planted.

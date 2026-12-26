@@ -1,4 +1,4 @@
-# FMGPT
+# FMClaude
 
 ## Regla de oro
 
@@ -11,8 +11,9 @@ El controlador adapta el cuerpo a la pelota. Godot reproduce los resultados.
 ## Trabajo por tarea
 
 1. Confirmá la raíz con `git rev-parse --show-toplevel` y revisá `git status -sb`.
-   En esta máquina trabajá en `C:\GitRepo\FMGPT`. Preservá el trabajo ajeno.
-2. Antes de editar, creá una rama independiente `codex/<tarea>` desde
+   En esta máquina trabajá en `C:\GitRepo\FMClaude`. FMGPT es otro proyecto:
+   se desarrolla por separado y nunca se modifica desde acá.
+2. Antes de editar, creá una rama independiente `claude/<tarea>` desde
    `origin/main` actualizado, salvo que corresponda continuar una rama de
    trabajo o partir de otra base indicada por el usuario. Nunca edites,
    actualices, fusiones ni publiques en `main` sin autorización explícita.
@@ -20,7 +21,7 @@ El controlador adapta el cuerpo a la pelota. Godot reproduce los resultados.
    únicamente archivos de la tarea. Comprobá `git diff --cached --check`
    y revisá `git diff --cached` antes del commit.
 4. Al finalizar una tarea validada con cambios, hacé automáticamente un
-   commit descriptivo en español y push de la rama, sin pedir confirmación
+   commit descriptivo y push de la rama, sin pedir confirmación
    adicional. Confirmá primero que `git branch --show-current` devuelve la
    rama de la tarea. Usá `git push -u origin HEAD:refs/heads/<rama>` con
    su nombre completo y verificá el SHA remoto. Nunca fuerces el push.
@@ -31,7 +32,8 @@ El controlador adapta el cuerpo a la pelota. Godot reproduce los resultados.
 
 ## Desarrollo y validación
 
-- La versión activa es `Retorno/`. Consultá los README de la raíz y de
+- La línea activa es `Enlace/` (rondo y 5 contra 5 en vivo). `Retorno/` es el duelo
+  fuera de línea. Consultá los README de la raíz y de
   Retorno. Conservá `historia/` como referencia y `terceros/Jolt/` como
   dependencia. Los prototipos tienen verificadores y requisitos propios.
 - Instalá `requirements.txt` en `.venv` y ejecutá `python -m pip check`.
@@ -48,3 +50,6 @@ El controlador adapta el cuerpo a la pelota. Godot reproduce los resultados.
   Durante la caída y la incorporación actuales los botines están fuera de
   Jolt. Verificá la separación con la pelota en ese intervalo y distinguí
   las posturas asistidas de la dinámica simulada.
+- Para el movimiento en vivo, corré las seis pruebas `prueba*.gd` de Enlace y
+  `medir_movimiento.gd`, que mide el patinaje de los botines apoyados.
+- Código y comentarios en inglés. Mensajes al usuario en español, cortos.
