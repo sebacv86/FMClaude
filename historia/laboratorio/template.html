@@ -1,0 +1,15 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cancha • Laboratorio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#102222;color:white;font:14px Arial,sans-serif;overflow:hidden;--lime:#d1fb64}canvas{display:block;touch-action:none}header,footer,aside,#result{position:absolute;background:#0b211fee;border:1px solid #ffffff29;border-radius:16px;padding:18px;box-shadow:0 6px 22px #08191525}
+header,footer{display:flex;align-items:center;gap:24px;left:24px}header{top:22px}strong{font-size:19px;letter-spacing:-.6px}em{color:var(--lime);font-style:normal}small{display:block;font:bold 10px Arial;letter-spacing:1.4px;color:#c0d2cc;margin-bottom:6px}aside{right:24px;top:22px;width:268px}button,select{background:#23413c;border:none;color:white;padding:11px;border-radius:8px;font:bold 13px Arial;cursor:pointer}button:hover,select:hover{filter:brightness(1.2)}select,input{width:100%;accent-color:var(--lime);margin:10px 0 0}label{display:block;margin:20px 0}output{float:right;color:var(--lime);font-weight:bold}#kick{background:var(--lime);color:#102720;width:100%;font-size:16px;padding:14px}.row{display:flex;gap:6px;margin-top:8px}.row>*{flex:1}footer{bottom:22px;font: bold 18px monospace}#result{bottom:22px;right:24px;font-weight:bold;color:var(--lime)}p{color:#b8cbc6;font-size:12px;margin-bottom:0;line-height:1.5}
+@media(max-width:850px),(max-height:630px){aside,header,footer,#result{zoom:.74}header,footer{gap:12px}}@media(max-width:620px){aside{top:auto;bottom:0;right:0;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}label,.row,select{margin:0}p,#result{display:none}footer{top:95px;bottom:auto}canvas{height:76vh!important}}
+</style>
+<header><strong><em>◉</em> CANCHA</strong><div><small>LABORATORIO 01</small>Pelota libre · 20 m</div><em id="fps">— FPS</em></header>
+<aside><strong>Configurá el tiro</strong><select id="preset" aria-label="Tipo de tiro"><option>Con efecto</option><option>Recto</option><option>Al palo</option><option>Rasante</option><option>Globo</option></select>
+<div id="controls" style="display:contents"></div>
+<button id="kick">Disparar</button><div class="row"><button id="pause">Pausa</button><button id="reset">Reiniciar</button></div>
+<div class="row"><button id="slow">1×</button><button id="step">+10 ms</button></div>
+<select id="cam" aria-label="Cámara"><option>Detrás de la pelota</option><option>Lateral</option><option>Aérea</option></select>
+<p>Arrastrá para girar · Rueda para acercar<br>Espacio para disparar · P para pausar</p></aside>
+<footer><div><small>TIEMPO</small><span id="time"></span></div><div><small>VELOCIDAD</small><span id="speed"></span></div><div><small>ALTURA</small><span id="height"></span></div><div><small>REBOTES</small><span id="bounce"></span></div></footer><div id="result"></div>
+<script>/*APP*/</script></html>
