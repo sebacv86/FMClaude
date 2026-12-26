@@ -1,18 +1,15 @@
-.venv/
+node_modules/
 __pycache__/
-.pytest_cache/
+.ruff_cache/
+.godot/
 *.pyc
-
-# videos and archives
-*.mp4
-*.avi
-*.mov
-*.mkv
-*.webm
-*.gif
+*.uid
+*.import
+.venv/
+build/
+salida/
+.env*
+*.exe
+*.dll
 *.zip
-*.7z
-*.rar
-
-# local tool state
-.claude/settings.local.json
+*.pem

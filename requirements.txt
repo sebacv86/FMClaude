@@ -1,6 +1,3 @@
-mujoco==4.2.0
-numpy
-imageio
-imageio-ffmpeg
-opencv-python
-pytest
+numpy==1.26.4
+scipy==1.17.0
+mujoco==3.3.7

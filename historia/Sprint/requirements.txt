@@ -1,0 +1,4 @@
+mujoco==3.3.7
+casadi==3.8.2
+numpy
+scipy

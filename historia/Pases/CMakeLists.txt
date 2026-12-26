@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.20)
+project(Pases LANGUAGES CXX)
+find_path(MJ_INCLUDE mujoco/mujoco.h HINTS "${MJ_ROOT}/include" REQUIRED)
+find_library(MJ_LIB NAMES mujoco libmujoco.so.3.3.7 HINTS "${MJ_ROOT}" "${MJ_ROOT}/lib" REQUIRED)
+add_executable(pases sim.cpp)
+target_compile_features(pases PRIVATE cxx_std_20)
+target_include_directories(pases PRIVATE "${MJ_INCLUDE}")
+target_link_libraries(pases PRIVATE "${MJ_LIB}")

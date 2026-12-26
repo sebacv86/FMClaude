@@ -1,0 +1,28 @@
+(30, 0) END 29.8198 -0.000120277 remaining 0.180197 maxGap 1.23794 hits 15
+(30, 0, 8.16, 12) END 29.7692 0.0369509 remaining 0.233693 maxGap 3.22618 hits 12
+Desvío, pérdida y recuperación (s) [4.01  5.175 6.69 ]
+Diferencia máxima entre recorridos del jugador hasta recuperar (m) 5.574329728332466
+(25, 4) END 24.7391 3.95798 remaining 0.264239 maxGap 1.23794 hits 13
+(16, -7) END 15.6621 -6.85219 remaining 0.368841 maxGap 1.23794 hits 9
+(32, 3) END 31.8329 2.98398 remaining 0.167909 maxGap 1.23794 hits 17
+(10, 1) END 9.58565 0.958522 remaining 0.41642 maxGap 1.23794 hits 6
+(18, -2) END 17.8789 -1.98654 remaining 0.121866 maxGap 1.23794 hits 10
+(24, 10) END 23.5875 9.82807 remaining 0.446904 maxGap 1.23794 hits 12
+(0, 14) END 4.99073e-06 13.7772 remaining 0.222804 maxGap 1.23794 hits 8
+(-10, 3) END -9.55657 2.86703 remaining 0.462938 maxGap 1.23794 hits 6
+(30, 0, 8, 11.8) END 29.8198 -0.000120277 remaining 0.180197 maxGap 1.23794 hits 15
+(30, 0, 8, 12) END 29.8198 -0.000120277 remaining 0.180197 maxGap 1.23794 hits 15
+(30, 0, 8, 12.2) END 29.846 0.00378728 remaining 0.154073 maxGap 1.24556 hits 15
+(30, 0, 8.1, 11.8) END 29.4447 0.0377251 remaining 0.556595 maxGap 1.68501 hits 13
+(30, 0, 8.1, 12) END 29.7951 0.0235956 remaining 0.2063 maxGap 2.19867 hits 14
+(30, 0, 8.1, 12.2) END 29.5167 0.0744438 remaining 0.488982 maxGap 2.72504 hits 14
+(30, 0, 8.2, 11.8) END 29.7681 0.0371412 remaining 0.234898 maxGap 3.34563 hits 13
+(30, 0, 8.2, 12) END 29.5382 0.116296 remaining 0.476187 maxGap 1.68095 hits 15
+(30, 0, 8.2, 12.2) END 29.6139 0.10114 remaining 0.399128 maxGap 1.72501 hits 15
+(30, 0, 8.3, 11.8) END 29.4849 0.111105 remaining 0.526917 maxGap 1.47326 hits 15
+(30, 0, 8.3, 12) END 29.763 0.0483902 remaining 0.241854 maxGap 1.38213 hits 16
+(30, 0, 8.3, 12.2) END 29.7431 0.0477109 remaining 0.261249 maxGap 1.23794 hits 16
+(30, 0, 8.4, 11.8) END 29.8141 0.093719 remaining 0.20822 maxGap 2.04676 hits 13
+(30, 0, 8.4, 12) END 29.9361 0.0327931 remaining 0.0718658 maxGap 1.933 hits 13
+(30, 0, 8.4, 12.2) END 29.721 0.0133217 remaining 0.279334 maxGap 1.23794 hits 16
+Choques, pérdidas y recuperaciones 13 5 5

@@ -1,0 +1,24 @@
+steady 0 picos torso, brazo y rodilla (grados/s) [ 335.  867. 1282.]
+pie con carga 0 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 6.545 s
+pie con carga 1 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 6.92 s
+steady pasos/s de 1,65 a 4,35 s 3.74 4.12
+giro [10, -4] km/h antes, vértice, salida [23.8  10.54 23.31]
+giro [10, 4] km/h antes, vértice, salida [24.44  8.96 22.13]
+duel separación mínima de ejes brazo/brazo y brazo/torso (m) 0.158 0.392
+duel 0 picos torso, brazo y rodilla (grados/s) [ 328.  912. 1248.]
+pie con carga 0 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 5.235 s
+pie con carga 1 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 6.035 s
+duel 1 picos torso, brazo y rodilla (grados/s) [ 311.  882. 1389.]
+pie con carga 0 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 0.935 s
+pie con carga 1 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 1.21 s
+duel pasos/s de 1,65 a 4,35 s 3.57 3.9
+duel pico de velocidad de pelota m/s 14.74
+press separación mínima de ejes brazo/brazo y brazo/torso (m) 0.128 0.238
+press 0 picos torso, brazo y rodilla (grados/s) [ 232.  718. 1274.]
+pie con carga 0 media y máximo m/s 0.0016 0.115 máximo por apoyo en cm 0.32 desde 4.585 s
+pie con carga 1 media y máximo m/s 0.0044 0.326 máximo por apoyo en cm 0.96 desde 5.285 s
+press 1 picos torso, brazo y rodilla (grados/s) [ 311.  845. 1291.]
+pie con carga 0 media y máximo m/s 0.0001 0.016 máximo por apoyo en cm 0.01 desde 5.425 s
+pie con carga 1 media y máximo m/s 0.0 0.0 máximo por apoyo en cm 0.0 desde 0.0 s
+press pasos/s de 1,65 a 4,35 s 3.57 3.93
+press pico de velocidad de pelota m/s 16.77
